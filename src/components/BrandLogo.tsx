@@ -11,18 +11,18 @@ interface BrandLogoProps {
 const STACKED_SIZES = {
   sm: {
     mark: "h-12",
-    title: "mt-2.5 text-[1.1rem] tracking-[0.14em]",
-    sub: "mt-1.5 text-[0.52rem] tracking-[0.36em]",
+    title: "mt-2.5 text-[1.1rem] tracking-[0.14em] -mr-[0.14em]",
+    sub: "mt-1.5 text-[0.52rem] tracking-[0.36em] -mr-[0.36em]",
   },
   md: {
     mark: "h-20",
-    title: "mt-3.5 text-[1.45rem] tracking-[0.15em]",
-    sub: "mt-2 text-[0.6rem] tracking-[0.4em]",
+    title: "mt-3.5 text-[1.45rem] tracking-[0.15em] -mr-[0.15em]",
+    sub: "mt-2 text-[0.6rem] tracking-[0.4em] -mr-[0.4em]",
   },
   lg: {
     mark: "h-24 sm:h-28",
-    title: "mt-4 text-[1.6rem] sm:text-[1.8rem] tracking-[0.15em]",
-    sub: "mt-2 text-[0.64rem] tracking-[0.42em]",
+    title: "mt-4 text-[1.6rem] sm:text-[1.8rem] tracking-[0.15em] -mr-[0.15em]",
+    sub: "mt-2 text-[0.64rem] tracking-[0.42em] -mr-[0.42em]",
   },
 } as const;
 
@@ -74,14 +74,14 @@ export function BrandLogo({
         decoding="async"
         className="h-10 w-auto shrink-0 object-contain"
       />
-      <span className="flex flex-col leading-none">
+      <span className="flex flex-col items-center text-center leading-none">
         <span
-          className={`font-serif text-[1.24rem] sm:text-[1.36rem] font-normal tracking-[0.16em] ${titleColor}`}
+          className={`font-serif text-[1.24rem] sm:text-[1.36rem] font-normal tracking-[0.16em] -mr-[0.16em] ${titleColor}`}
         >
           Av. ELA KIZIL
         </span>
         <span
-          className={`mt-1.5 text-[0.6rem] font-medium tracking-[0.38em] uppercase ${subColor}`}
+          className={`mt-1.5 text-[0.6rem] font-medium tracking-[0.38em] -mr-[0.38em] uppercase ${subColor}`}
         >
           HUKUK BÜROSU
         </span>
