@@ -1,7 +1,7 @@
 import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
 import { PRACTICE_AREAS } from "../data/practiceAreas";
-import { FIRM_INFO } from "../data/siteConfig";
+import { FIRM_INFO, SITE_ASSETS } from "../data/siteConfig";
 import { BrandLogo } from "./BrandLogo";
 
 export function Footer() {
@@ -134,8 +134,34 @@ export function Footer() {
             sunumudur.
           </p>
 
-          <div className="mt-6 flex flex-col items-start justify-between gap-4 border-t border-white/8 pt-6 text-[11px] tracking-[0.14em] text-[#F5F3EE]/50 uppercase sm:flex-row sm:items-center">
+          <div className="mt-6 flex flex-col items-start justify-between gap-4 border-t border-white/8 pt-6 text-[11px] tracking-[0.14em] text-[#F5F3EE]/55 uppercase sm:flex-row sm:items-center">
             <p>© {new Date().getFullYear()} Av. Ela Kızıl Hukuk Bürosu — Kırşehir</p>
+
+            <a
+              href="https://eycodex.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="EyCodex — Web Tasarım, Yazılım & Dijital Çözümler"
+              className="group inline-flex items-center gap-3 border border-white/12 bg-white/[0.03] px-4 py-2 normal-case tracking-normal text-[#F5F3EE]/75 transition-all duration-300 hover:border-[#C9A96E]/60 hover:bg-white/[0.06] hover:text-white"
+            >
+              <span className="text-[11px] font-medium tracking-[0.08em] text-[#F5F3EE]/60 group-hover:text-[#F5F3EE]/90">
+                Tasarım:
+              </span>
+              <img
+                src={SITE_ASSETS.eycodexLogo}
+                alt="EyCodex"
+                width={96}
+                height={22}
+                loading="lazy"
+                decoding="async"
+                className="h-[18px] w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+              />
+              <ArrowUpRight
+                className="h-3.5 w-3.5 text-[#C9A96E] transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                aria-hidden="true"
+              />
+            </a>
+
             <div className="flex items-center gap-6">
               <Link to="/kvkk" className="hover:text-[#DEC594]">
                 KVKK Aydınlatma

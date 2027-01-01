@@ -13,6 +13,7 @@ export const SITE_ASSETS = {
   consultationRoom: `${CDN_BASE}/images/consultation-room.webp`,
   legalLibrary: `${CDN_BASE}/images/legal-library.webp`,
   architecturalCorridor: `${CDN_BASE}/images/architectural-corridor.webp`,
+  eycodexLogo: "https://storage.googleapis.com/eycodex/eycodex-main/assets/images/eycodexlogo.webp",
 } as const;
 
 export const FIRM_INFO = {
